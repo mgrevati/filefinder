@@ -1,0 +1,23 @@
+# Compiled binaries & object files
+FileMind/backend/build/
+FileMind/backend/bin/
+*.o
+*.exe
+*.out
+*.dll
+*.so
+*.dylib
+
+# Runtime databases, logs & test workspaces
+FileMind/backend/database/*.db
+FileMind/backend/database/*.db-wal
+FileMind/backend/database/*.db-shm
+FileMind/backend/logs/*.log
+FileMind/backend/.filemind_trash/
+FileMind/backend/tests/tmp_workspace/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/

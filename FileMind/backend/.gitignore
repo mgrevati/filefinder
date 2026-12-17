@@ -1,0 +1,23 @@
+# Compiled objects and binaries
+build/
+bin/
+*.o
+*.exe
+*.out
+*.dll
+*.so
+*.dylib
+
+# Runtime databases and logs
+database/*.db
+database/*.db-wal
+database/*.db-shm
+logs/*.log
+.filemind_trash/
+tests/tmp_workspace/
+
+# Editor / OS junk
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/

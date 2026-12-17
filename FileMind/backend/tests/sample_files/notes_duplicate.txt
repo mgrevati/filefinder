@@ -1,0 +1,6 @@
+FileMind Sample Document
+Topic: Intelligent File Indexing and Knowledge Discovery
+Keywords: sqlite3, sha256, trie, avl, graph, bfs, dfs, recovery
+
+This plain-text note demonstrates content-based searching in FileMind.
+Users can search for keywords like "knowledge" or "recovery" inside document contents.
